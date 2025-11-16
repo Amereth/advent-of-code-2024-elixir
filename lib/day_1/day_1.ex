@@ -1,7 +1,6 @@
 defmodule Advent.Day1 do
   def src do
     File.read!("lib/day_1/input.txt")
-    # File.read!("lib/day_1/test-input.txt")
     |> String.split("\n", trim: true)
     |> Enum.map(&String.split(&1))
     |> Enum.reduce([[], []], fn i, acc ->
